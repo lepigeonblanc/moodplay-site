@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["3X2BHN55M2.com.hkr.MoodPlay"],
+        "components": [
+          { "/": "/p", "comment": "Playlist partagée depuis MoodPlay" },
+          { "/": "/p/", "comment": "Même lien avec une barre finale" }
+        ]
+      }
+    ]
+  }
+}
