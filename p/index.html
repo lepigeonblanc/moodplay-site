@@ -87,7 +87,7 @@ async function render() {
     app.replaceChildren(el("div", { className: "error" },
       error.message === "version"
         ? "Ce lien a été créé avec une version plus récente de MoodPlay."
-        : "Ce lien de playlist est incomplet ou abîmé."));
+        : "Ce lien de playlist est incomplet. Si ta messagerie affiche « Voir plus » sous le message, appuie dessus pour afficher le lien en entier, puis touche-le."));
     return;
   }
   document.title = `${playlist.n} · MoodPlay`;
